@@ -4,8 +4,8 @@ The ROBOL interpreter project was a mandatory exercise at UiO for the subject IN
 ## Robol Interpreter
 The ROBOL language consists of instructions given to a robot to make it move in a two-dimensional grid-esque world. These instructions span from simple steps of a fixed length to looping steps of variable length or mathematical expressions. The full abstract syntax tree can be seen under the ROBOL Grammar-section. The robot can only move the direction it is looking, and its orientation is strictly tied to the four cardinal directions. 
 
-![Example illustration of a typical ROBOL state](./robol-interpreter/images/grid.png)
-Here is an example of a ROBOL state, where the world is a 7x8 grid system.
+![Example illustration of a typical ROBOL state](./robol-interpreter/images/grid.png)  
+Here is an example of a ROBOL state, where the world is a 7x8 grid system and the ROBOL robot is located at square (3, 3).
 
 ## ROBOL Grammar
 Below is the full AST (abstract syntax tree) for the ROBOL language. This syntax tree is to be represented and implemented in the programming language of choice.
